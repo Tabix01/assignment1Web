@@ -1,0 +1,31 @@
+.link{
+    color: red;
+    font-size: 40px;
+    text-decoration: none;
+}.MyImage {
+    width: 400px;
+}
+
+.btn{
+    color: white;
+    background-color: #10507e;
+    padding: 20px 40px;
+    border-radius: 20px;
+    border: #10507e;
+    font-size: 20px;
+}
+
+.sub{
+    font-size: 40px;
+    color: white;
+    background-color: #10507e;
+}
+.Myform{
+    border: 2px solid black;
+    padding: 20px;
+    font-size: 20px;
+    
+}.Myform input{
+    
+    margin-bottom: 20px;
+}
